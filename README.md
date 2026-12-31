@@ -6,7 +6,7 @@ Scarborough, ON, Canada (Toronto/GTA) · Open to entry-level and junior roles in
 
 ## About
 
-I hold an Ontario College Graduate Certificate in Artificial Intelligence & Data Science from Loyalist College (2024–2025) and a BSc in Mathematics (2017–2020). As an Associate Software Engineer at Se-Mentor Solutions (2021–2023), I worked with SQL workflows, Informatica MDM, Salesforce, and Oracle, focusing on data validation, troubleshooting, application support, incident investigation, and UAT/regression testing. I also bring customer-facing problem-solving experience from a high-volume service environment, including overnight shifts.
+I hold an Ontario College Graduate Certificate in Artificial Intelligence & Data Science from Loyalist College (2024–2025) and a BSc in Mathematics (2017–2020). As an Associate Software Engineer at Se-Mentor Solutions (2021–2023), I worked with SQL workflows, Informatica MDM, Salesforce, and Oracle, focusing on data validation, troubleshooting, application support, incident investigation, and UAT/regression testing.
 
 ## Skills
 
