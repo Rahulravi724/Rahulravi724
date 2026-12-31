@@ -1,16 +1,34 @@
-## Hi there 👋
+# Rahul Batherikal
 
-<!--
-**Rahulravi724/Rahulravi724** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst / BI & SQL | Application & Tech Support**
 
-Here are some ideas to get you started:
+Scarborough, ON, Canada (Toronto/GTA) · Open to entry-level and junior roles in data analysis, BI, SQL, application support, IT/tech support, and customer support — Toronto/GTA, remote in Ontario/Canada, willing to relocate, available to start immediately, any shift.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I hold an Ontario College Graduate Certificate in Artificial Intelligence & Data Science from Loyalist College (2024–2025) and a BSc in Mathematics (2017–2020). As an Associate Software Engineer at Se-Mentor Solutions (2021–2023), I worked with SQL workflows, Informatica MDM, Salesforce, and Oracle, focusing on data validation, troubleshooting, application support, incident investigation, and UAT/regression testing. I also bring customer-facing problem-solving experience from a high-volume service environment, including overnight shifts.
+
+## Skills
+
+- **Data & BI:** SQL, Python, Power BI, Tableau, Excel, ETL, reporting, data validation
+- **Platforms & tools:** Salesforce, Informatica MDM, Oracle, AWS, GCP, scikit-learn
+- **Support:** application support, database troubleshooting, Windows troubleshooting, ticket handling and escalation, incident investigation, UAT/regression testing
+
+## Featured projects
+
+- **Flight Delay Prediction** — machine learning project (details on my resume; code to be published here)
+- **Telecom Customer Churn Analysis** — customer churn analysis project (details on my resume; code to be published here)
+- **[ML_samples](https://github.com/Rahulravi724/ML_samples)** — Python/pandas notebook practising GroupBy aggregation, joins, and concatenation
+
+## Certifications
+
+- Microsoft Azure Fundamentals
+- Salesforce Administrator
+- Google Technical Support Fundamentals
+- Google Introduction to AI
+- Google Maximize Productivity with AI Tools
+
+## Contact
+
+- Email: [rahulravi724@gmail.com](mailto:rahulravi724@gmail.com)
+- LinkedIn: [linkedin.com/in/rahulbatherikal-5a4091214](https://www.linkedin.com/in/rahulbatherikal-5a4091214/)
