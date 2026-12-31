@@ -16,6 +16,7 @@ I hold an Ontario College Graduate Certificate in Artificial Intelligence & Data
 
 ## Featured projects
 
+- **[Retail Sales SQL/BI Analysis](https://github.com/Rahulravi724/retail-sales-sql-bi)** — SQL/BI retail sales analysis with RFM segmentation and cohort retention on synthetic sample data
 - **[Flight Delay Prediction](https://github.com/venkatsai2020/Flight_Delay_Predection)** — team machine learning project predicting flight delays (Python/Jupyter)
 - **[Telecom Customer Churn Prediction](https://github.com/Mohamed-Maaz-Rehan/Telecom-Churn-Prediction)** — team project analysing and predicting telecom customer churn (Python/Jupyter)
 - **[ML_samples](https://github.com/Rahulravi724/ML_samples)** — Python/pandas notebook practising GroupBy aggregation, joins, and concatenation
