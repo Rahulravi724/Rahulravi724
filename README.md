@@ -32,3 +32,4 @@ I hold an Ontario College Graduate Certificate in Artificial Intelligence & Data
 
 - Email: [rahulravi724@gmail.com](mailto:rahulravi724@gmail.com)
 - LinkedIn: [linkedin.com/in/rahulbatherikal-5a4091214](https://www.linkedin.com/in/rahulbatherikal-5a4091214/)
+- Portfolio: [rahulravi724.github.io](https://rahulravi724.github.io/)
